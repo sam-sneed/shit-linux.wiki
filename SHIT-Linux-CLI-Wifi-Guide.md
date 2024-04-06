@@ -1,4 +1,6 @@
 NOTE: FOR T2 MAC USERS, YOU MUST USE [THIS SCRIPT](https://github.com/sam-sneed/shit-t2blobs/tree/main) FIRST
+
+
 To connect to a Wi-Fi network using the `ip` command in Linux, you typically use the `ip` command in conjunction with the `iwconfig` or `iw` command, which is used to manipulate wireless devices and their configuration. Here's a general outline of the steps:
 
 1. **Scan for available Wi-Fi networks:**
