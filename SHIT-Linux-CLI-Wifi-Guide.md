@@ -1,3 +1,5 @@
+NOTE: FOR T2 MAC USERS, YOU MUST USE [THIS SCRIPT](https://github.com/sam-sneed/shit-t2blobs/tree/main) FIRST
+
 1. run ```ls /sys/class/net``` and find your Wi-Fi device (typically starts with "wlp" or "wlan", this is for debugging)
 2. Check for networks by running ```nmcli device wifi list```
 3. Find the network you want to connect to.
